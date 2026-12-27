@@ -18,11 +18,11 @@
 
 I build, secure, and support reliable cloud and IT systems—bridging hands-on infrastructure engineering with practical app development, AI product thinking, and **Servant Leadership**. Bilingual in **French (Native)** and **English (CEFR C1)**.
 
-- 🎓 **BAS Information Technology  System Administration**  Ensign College via BYU-Pathway Worldwide | **GPA: 3.99 / 4.00** | Expected April 2027
-- 🏅 **AAS Information Technology**  Ensign College (Awarded August 2026)
+- 🎓 **BAS Information Technology — System Administration** — Ensign College via BYU-Pathway Worldwide | **GPA: 3.99 / 4.00** | Expected April 2027
+- 🏅 **AAS Information Technology** — Ensign College (Awarded August 2026)
 - 🏅 **Certificates:** IT Professional (Apr 2026) · Professionalism (Aug 2026) · Technical Support Engineer (Oct 2025) · Servant Leadership
 - 🌐 **Live Platforms:** Founder & Cloud/AI Lead at [**medlynk.me**](https://medlynk.me) (AWS) | Contract Web Developer at [**cheewfoundatio.org**](https://cheewfoundatio.org)
-- 🎯 **2027 Cert Targets:** CompTIA Security+ · AWS Certified Solutions Architect – Associate
+- 🎯 **2027 Cert Targets:** AWS Certified Solutions Architect – Associate · HashiCorp Certified: Terraform Associate
 - 💼 **Open to 2027 Roles:** Cloud Admin (AWS/Azure) · Systems Admin (Windows/Linux) · IT/Tech Support · DevOps · App/Web Dev · AI Product Analyst
 
 ---
@@ -33,6 +33,7 @@ I build, secure, and support reliable cloud and IT systems—bridging hands-on i
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows_Server_2019/2022-0078D6?style=flat&logo=windows&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=microsoft&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
@@ -62,49 +63,24 @@ I build, secure, and support reliable cloud and IT systems—bridging hands-on i
 
 | Project | Role & Impact | Tech Stack |
 |---------|---------------|------------|
-| [**Medlynk Africa (`medlynk.me`)**](https://medlynk.me) | **Founder, App Dev, Cloud Specialist (AWS) & AI Product Analyst** Bilingual (FR/EN) healthcare access platform with real-time pharmacy search, OTP auth (+237 MTN/Orange), SMS alerts, and GPS distance engine. | AWS · Node.js · Express · SQL Server 2022 · React Native · Google Maps API · Africa's Talking |
-| [**Cheew Foundation (`cheewfoundatio.org`)**](https://cheewfoundatio.org) | **Contract Web Developer & Maintainer**  Built, deployed, and maintain the official organizational website, managing uptime, performance, accessibility, and content updates. | Web Dev · DNS/SSL · Hosting & Maintenance |
-| **Gym Optimized LLC** | **Team Leader & Backend Developer (Internship)**  Led a 4-person team shipping a production-ready iOS/Android fitness app: 14-table Azure SQL DB, 10 route files (24 REST endpoints), 146 parameterized queries, JWT auth, and RevenueCat billing. | Azure App Service · Azure SQL · Node.js · REST API · Git/GitHub · EAS Build |
+| [**Medlynk Africa (`medlynk.me`)**](https://medlynk.me) | **Founder, App Dev, Cloud Specialist (AWS) & AI Product Analyst** — Bilingual (FR/EN) healthcare access platform with real-time pharmacy search, OTP auth (+237 MTN/Orange), SMS alerts, and GPS distance engine. | AWS · Node.js · Express · SQL Server 2022 · React Native · Google Maps API · Africa's Talking |
+| [**Cheew Foundation (`cheewfoundatio.org`)**](https://cheewfoundatio.org) | **Contract Web Developer & Maintainer** — Built, deployed, and maintain the official organizational website, managing uptime, performance, accessibility, and content updates. | Web Dev · DNS/SSL · Hosting & Maintenance |
+| **Gym Optimized LLC** | **Team Leader & Backend Developer (Internship)** — Led a 4-person team shipping a production-ready iOS/Android fitness app: 14-table Azure SQL DB, 10 route files (24 REST endpoints), 146 parameterized queries, JWT auth, and RevenueCat billing. | Azure App Service · Azure SQL · Node.js · REST API · Git/GitHub · EAS Build |
 
 ---
 
-## 🏗️ Enterprise Sysadmin Projects (Stage 1)
+## 📌 Public Infrastructure, Cloud & Security Repositories
 
-| # | Project | Status | Stack |
-|---|---------|--------|-------|
-| 01 | [AD & GPO Hardening Lab](https://github.com/engrashu/ad-enterprise-hardening-lab) | 🔨 In Progress | Windows Server 2022 · 17 GPOs (NIST/CIS) · PowerShell |
-| 02 | Automated User Lifecycle Management | 📅 Planned | PowerShell · AD · SMTP |
-| 03 | Hybrid Identity — AD + Entra ID Sync | 📅 Planned | Azure · Entra Connect · Conditional Access |
-| 04 | Enterprise Monitoring & Alerting Stack | 📅 Planned | Datadog · New Relic · Grafana |
-| 05 | Zero-Trust Network Segmentation Lab | 📅 Planned | pfSense · VLANs · Suricata |
-| 06 | Linux Hardening & CIS Compliance | 📅 Planned | Ubuntu · Ansible · OpenSCAP |
-| 07 | Microsoft Intune MDM Deployment | 📅 Planned | Intune · Entra ID · Autopilot |
-| 08 | Backup, DR & Business Continuity Plan | 📅 Planned | Veeam · BorgBackup · 3-2-1 Rule |
-| 09 | ITSM Helpdesk System Deployment | 📅 Planned | GLPI · ITIL · SLA Management |
-| 10 | Enterprise IT Infrastructure Capstone | 📅 Planned | Full Stack Enterprise IT |
-
-## ☁️ Cloud Engineering Projects (Stage 2: 2027)
-
-| # | Project | Status | Stack |
-|---|---------|--------|-------|
-| C1 | Multi-Tier AWS Web App (High Availability) | 📅 Planned | EC2 · RDS · ALB · Terraform |
-| C2 | AWS IAM & Security Governance Framework | 📅 Planned | IAM · CloudTrail · GuardDuty · Config |
-| C3 | CI/CD Pipeline on AWS (Production Grade) | 📅 Planned | CodePipeline · ECS · Docker · SonarQube |
-| C4 | Azure Hybrid Cloud Infrastructure | 📅 Planned | Azure VNet · Bastion · Monitor · VPN |
-| C5 | Cloud FinOps & Cost Optimization Report | 📅 Planned | AWS Cost Explorer · Azure Cost Mgmt |
-
----
-
-## 📌 Previously Built Labs
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **Linux File Server on AWS** | Ubuntu EC2 with Samba, UFW, ACLs, automation | Ubuntu · AWS · Samba · Bash |
-| **Proxmox Windows Server Infrastructure** | AD DS, DHCP, DNS, domain controllers on Proxmox VE | Windows Server 2022 · Proxmox |
-| **AWS DevOps CI/CD Pipeline** | Jenkins, Maven, Tomcat, SonarQube, New Relic on EC2 | AWS · Jenkins · Maven · Java |
-| **Cisco Network Simulations** | Enterprise topologies, routing, VLANs in Packet Tracer | Cisco · Packet Tracer |
-| [**C2 Python Demo**](https://github.com/engrashu/c2-python-demo) | Educational Command & Control infrastructure in Python | Python · Sockets · Threading |
-| **Kubernetes with Kops on AWS** | K8s cluster provisioning using kops | Kubernetes · kops · AWS |
+| Repository | What It Demonstrates | Stack |
+|------------|----------------------|-------|
+| [**Azure Enterprise Infrastructure**](https://github.com/engrashu/azure-enterprise-infrastructure-project) | Entra ID, Windows Server VMs, Azure networking, storage, backup, monitoring, and security controls. | Microsoft Azure · Entra ID · Windows Server |
+| [**Linux File Server Deployment**](https://github.com/engrashu/linux-file-server-deployment) | Automated Ubuntu 24.04 LTS file server on AWS EC2 with Samba, UFW firewall, POSIX ACLs, SSH hardening, and cron maintenance. | AWS EC2 · Ubuntu · Samba · UFW · Bash |
+| [**Terraform IaC: Proxmox VM Deployment**](https://github.com/engrashu/Terraform-Infrastructure-as-Code-Proxmox-VM-Deployment) | Automated Ubuntu VM provisioning on Proxmox VE 9.1.5 using Terraform, Cloud-Init, and API token auth. | Terraform · Proxmox VE · Cloud-Init |
+| [**Kubernetes with kops on AWS**](https://github.com/engrashu/kops-k8s) | Kubernetes cluster provisioning and management on AWS EC2 using `kops`. | Kubernetes · kops · AWS EC2 |
+| [**C2 Python Demo**](https://github.com/engrashu/c2-python-demo) | Educational Command & Control infrastructure built with raw sockets and multithreading. | Python · Sockets · Threading |
+| [**Metasploit Process Migration Lab**](https://github.com/engrashu/metasploit-process-migration-lab) | Controlled cybersecurity lab demonstrating process migration concepts. | Security Lab · Linux |
+| [**AWS Cloud Race**](https://github.com/engrashu/aws-cloud-race) | Interactive web-based AWS knowledge quiz. | HTML · AWS |
+| [**Linux Shell Scripting**](https://github.com/engrashu/scripting) | Bash automation and Linux package management scripts. | Bash · Linux |
 
 ---
 
@@ -124,8 +100,8 @@ I build, secure, and support reliable cloud and IT systems—bridging hands-on i
 | Windows Server 2022: Active Directory | LinkedIn Learning | Jul 2025 |
 | PowerShell 7 Essential Training | LinkedIn Learning | Jul 2025 |
 | Introduction to Prompt Engineering | LinkedIn Learning | Mar 2026 |
-| 🎯 CompTIA Security+ *(planned)* | CompTIA | Target: 2027 |
-| 🎯 AWS Solutions Architect – Associate *(planned)* | AWS | Target: 2027 |
+| 🎯 AWS Certified Solutions Architect – Associate *(planned)* | AWS | Target: 2027 |
+| 🎯 HashiCorp Certified: Terraform Associate *(planned)* | HashiCorp | Target: 2027 |
 
 ---
 
