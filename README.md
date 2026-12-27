@@ -18,8 +18,8 @@
 
 I build, secure, and support reliable cloud and IT systems—bridging hands-on infrastructure engineering with practical app development, AI product thinking, and **Servant Leadership**. Bilingual in **French (Native)** and **English (CEFR C1)**.
 
-- 🎓 **BAS Information Technology – System Administration** — Ensign College via BYU-Pathway Worldwide | **GPA: 3.99 / 4.00** | Expected April 2027
-- 🏅 **AAS Information Technology** — Ensign College (Awarded August 2026)
+- 🎓 **BAS Information Technology  System Administration**  Ensign College via BYU-Pathway Worldwide | **GPA: 3.99 / 4.00** | Expected April 2027
+- 🏅 **AAS Information Technology**  Ensign College (Awarded August 2026)
 - 🏅 **Certificates:** IT Professional (Apr 2026) · Professionalism (Aug 2026) · Technical Support Engineer (Oct 2025) · Servant Leadership
 - 🌐 **Live Platforms:** Founder & Cloud/AI Lead at [**medlynk.me**](https://medlynk.me) (AWS) | Contract Web Developer at [**cheewfoundatio.org**](https://cheewfoundatio.org)
 - 🎯 **2027 Cert Targets:** CompTIA Security+ · AWS Certified Solutions Architect – Associate
@@ -62,9 +62,9 @@ I build, secure, and support reliable cloud and IT systems—bridging hands-on i
 
 | Project | Role & Impact | Tech Stack |
 |---------|---------------|------------|
-| [**Medlynk Africa (`medlynk.me`)**](https://medlynk.me) | **Founder, App Dev, Cloud Specialist (AWS) & AI Product Analyst** — Bilingual (FR/EN) healthcare access platform with real-time pharmacy search, OTP auth (+237 MTN/Orange), SMS alerts, and GPS distance engine. | AWS · Node.js · Express · SQL Server 2022 · React Native · Google Maps API · Africa's Talking |
-| [**Cheew Foundation (`cheewfoundatio.org`)**](https://cheewfoundatio.org) | **Contract Web Developer & Maintainer** — Built, deployed, and maintain the official organizational website, managing uptime, performance, accessibility, and content updates. | Web Dev · DNS/SSL · Hosting & Maintenance |
-| **Gym Optimized LLC** | **Team Leader & Backend Developer (Internship)** — Led a 4-person team shipping a production-ready iOS/Android fitness app: 14-table Azure SQL DB, 10 route files (24 REST endpoints), 146 parameterized queries, JWT auth, and RevenueCat billing. | Azure App Service · Azure SQL · Node.js · REST API · Git/GitHub · EAS Build |
+| [**Medlynk Africa (`medlynk.me`)**](https://medlynk.me) | **Founder, App Dev, Cloud Specialist (AWS) & AI Product Analyst** Bilingual (FR/EN) healthcare access platform with real-time pharmacy search, OTP auth (+237 MTN/Orange), SMS alerts, and GPS distance engine. | AWS · Node.js · Express · SQL Server 2022 · React Native · Google Maps API · Africa's Talking |
+| [**Cheew Foundation (`cheewfoundatio.org`)**](https://cheewfoundatio.org) | **Contract Web Developer & Maintainer**  Built, deployed, and maintain the official organizational website, managing uptime, performance, accessibility, and content updates. | Web Dev · DNS/SSL · Hosting & Maintenance |
+| **Gym Optimized LLC** | **Team Leader & Backend Developer (Internship)**  Led a 4-person team shipping a production-ready iOS/Android fitness app: 14-table Azure SQL DB, 10 route files (24 REST endpoints), 146 parameterized queries, JWT auth, and RevenueCat billing. | Azure App Service · Azure SQL · Node.js · REST API · Git/GitHub · EAS Build |
 
 ---
 
